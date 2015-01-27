@@ -23,3 +23,6 @@ This function has no return value.
 ''This function has no parameter''
 *'''Return values''' : 
 This function return the id of the Bitbucket account's owner.
+== function create_repo ==
+*'''Syntax''' : 
+''void'' '''create_repo(''' $repo_name [,$description="",$is_private="on",$forking="no_public_forks",$no_forks= false,$no_public_forks=true] ''')'''
