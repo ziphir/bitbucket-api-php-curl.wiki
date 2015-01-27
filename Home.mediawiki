@@ -26,3 +26,7 @@ This function return the id of the Bitbucket account's owner.
 == function create_repo ==
 *'''Syntax''' : 
 ''void'' '''create_repo(''' $repo_name [,$description="",$is_private="on",$forking="no_public_forks",$no_forks= false,$no_public_forks=true] ''')'''
+*'''Parameters''' : 
+''This function has one required parameter, the name of repository. Other parameters are optional.''
+*'''Return values''' : 
+''This function has no return value.''
