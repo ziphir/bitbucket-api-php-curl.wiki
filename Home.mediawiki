@@ -49,3 +49,11 @@ This function return the id of the Bitbucket account's owner.
 ''Other parameters are optional.''
 *'''Return values''' : 
 ''This function has no return value''
+== function raw_node ==
+*'''Syntax''' : 
+''raw_node'' | ''false'' '''raw_node(''' $repo_name ''')'''
+*'''Parameters''' : 
+'''$repo_name''' : ''Name of repository that you want to get its current raw_node.''
+*'''Return values''' : 
+''In case of success, this function return the current raw_node value of a particular repository. Otherwise, this function return false.''<br />
+'''NOTE :''' ''This function may not work properly if it has used with a repository that doesn't have an already  committed files to it.''
