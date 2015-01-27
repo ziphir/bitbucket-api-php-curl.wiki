@@ -16,3 +16,10 @@ In case of success, this function return a ''csrftoken'' that can be used when t
 **'''$echo''' ''(optional)'' : ''By default , this parameter is set to '1'. When this parameter is set to '1' , the result of login is shown, else if this parameter is set to 0, no result is shown.''
 *'''Return values''':
 This function has no return value.
+== function owner_id() ==
+*'''Syntax''' :
+''id'' '''owner_id(''' ''void'' ''')'''
+*'''Parameters''' :
+''This function has no parameter''
+*'''Return values''' : 
+This function return the id of the Bitbucket account's owner.
