@@ -16,7 +16,7 @@ In case of success, this function return a ''csrftoken'' that can be used when t
 **'''$echo''' ''(optional)'' : ''By default , this parameter is set to '1'. When this parameter is set to '1' , the result of login is shown, else if this parameter is set to 0, no result is shown.''
 *'''Return values''':
 This function has no return value.
-== function owner_id() ==
+== function owner_id ==
 *'''Syntax''' :
 ''id'' '''owner_id(''' ''void'' ''')'''
 *'''Parameters''' :
@@ -30,3 +30,22 @@ This function return the id of the Bitbucket account's owner.
 ''This function has one required parameter, the name of repository. Other parameters are optional.''
 *'''Return values''' : 
 ''This function has no return value.''
+== function make_file ==
+*'''Syntax''':
+''void'' '''make_file(''' $file_name, $repo_name, $file_content [,$branch="master"] ''')'''
+*'''Parameters''' : 
+**'''$file_name''' : ''Name of file that you want to create''
+**'''$repo_name''' : ''Name of repository that you want to create the file in''
+**'''$file_content''' : ''The content of the file that you want to create''
+**'''$branch (optional)''' : ''Name of branch that you want to create file in. By default, $branch is set to 'master'. ''
+*'''Return values''' : 
+''This function has no return value''
+== function import_repo ==
+*'''Syntax''' : 
+''void'' '''import_repo(''' $repo_name, $url [,$description="",$is_private="on",$forking="no_public_forks",$no_forks= false,$no_public_forks=true] ''')'''
+*'''Parameters''' : 
+**'''$repo_name''': ''Name of repository after importing''
+**'''$url''': ''The URL of the Git repository to clone. If no url is provided, 'https://github.com/ziphir/web.git' will be cloned by default.''
+''Other parameters are optional.''
+*'''Return values''' : 
+''This function has no return value''
