@@ -1,5 +1,9 @@
 == How to use ? ==
 This class has a number of function that interact with '''php-curl''', all of this functions are explained here.
 == function csrftoken ==
-'''Syntax''' : 
-csrftoken|false '''csrftoken('''<pre style="color: blue;">void</pre>''')''' 
+*'''Syntax''' : 
+''csrftoken'' | ''false'' '''csrftoken(''' ''void'' ''')'''
+*'''Parameters''' :
+''This function has no parameter''
+*'''Return values''' :
+In case of success, this function return a ''csrftoken'' that can be used when trying to loggin. Else this function return ''false''
