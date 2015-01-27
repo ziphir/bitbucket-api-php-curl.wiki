@@ -2,4 +2,4 @@
 This class has a number of function that interact with '''php-curl''', all of this functions are explained here.
 == function csrftoken ==
 '''Syntax''' : 
-csrftoken|false '''csrftoken('''<p style="color: blue;">void</p>''')''' 
+csrftoken|false '''csrftoken('''<pre style="color: blue;">void</pre>''')''' 
